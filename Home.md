@@ -55,5 +55,5 @@ isNumber()
 - 짧고 직관적이되, 나머지 사항은 슬랙 또는 깃 이슈를 이용합시다.
 
 ## 🌿 브렌치 네이밍 (Branch Naming)
-`현재진행중타입_페이지명 or 기능`
-ex) feature_ACCOUNT, design_LOGIN
+`현재진행중타입_페이지명 or 기능`  
+ex) `feature_ACCOUNT`, `design_LOGIN`
