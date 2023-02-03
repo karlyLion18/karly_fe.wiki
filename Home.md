@@ -11,7 +11,7 @@ Market Karly 프로젝트 18조의 wiki페이지에 오신걸 환영합니다 �
 저희는 `upstream > develop`에 Pull Request를 요청합니다! <i>`main`</i>브랜치는 프로젝트 최종에 합칠것이므로 막아놨습니다!
 
 # 💫 Convention 
-## 📛**Naming Convention**
+## 📛 **Naming Convention**
 
 ✅ **20자 미만 최대한 직관적** 지어주세요.  
 ✅ **약칭 사용을 지양**해주세요 ( ex) let idx; → no! , let index; → yes)
@@ -35,7 +35,7 @@ hasNumber()
 isNumber()
 ```
 
-## 💬커밋 컨벤션 (Commit Convention)
+## 💬 커밋 컨벤션 (Commit Convention)
 
 → 결과 :  **[feat] A기능 추가 #10**
 
