@@ -11,7 +11,7 @@ Market Karly 프로젝트 18조의 wiki페이지에 오신걸 환영합니다 �
 저희는 `upstream > develop`에 Pull Request를 요청합니다! <i>`main`</i>브랜치는 프로젝트 최종에 합칠것이므로 막아놨습니다!
 
 # 💫 Convention 
-## **Naming Convention**
+## 📛**Naming Convention**
 
 ✅ **20자 미만 최대한 직관적** 지어주세요.  
 ✅ **약칭 사용을 지양**해주세요 ( ex) let idx; → no! , let index; → yes)
@@ -53,3 +53,7 @@ isNumber()
 
 - 커밋 메시지가 너무 길지 않아야합니다.
 - 짧고 직관적이되, 나머지 사항은 슬랙 또는 깃 이슈를 이용합시다.
+
+## 🌿 브렌치 네이밍 (Branch Naming)
+`현재진행중타입_페이지명 or 기능`
+ex) feature_ACCOUNT, design_LOGIN
